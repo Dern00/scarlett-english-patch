@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Scarlett English Patch" width="100%">
-</p>
+![Scarlett logo and Amelia overlooking the Okinawan coast](banner.png)
 
 # Scarlett English Patch
 
